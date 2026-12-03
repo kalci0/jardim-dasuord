@@ -1,0 +1,117 @@
+
+[
+  {
+    "livro": "Amar é inadiável",
+    "autor": "Socorro Acioli",
+    "editora": "Planeta",
+    "ano": "2026"
+  },
+  {
+    "livro": "Um sopro de vida",
+    "autor": "Clarice Lispector",
+    "editora": "Rocco Digital",
+    "ano": "2020"
+  },
+  {
+    "livro": "Clara dos Anjos",
+    "autor": "Lima Barreto",
+    "editora": "Ática",
+    "ano": "2020"
+  },
+  {
+    "livro": "Fausto 1: uma tragédia - primeira parte",
+    "autor": "Johann Wolfgang von Goethe",
+    "editora": "Editora 34",
+    "ano": "2016"
+  },
+  {
+    "livro": "Torto Arado",
+    "autor": "Itamar Vieira Junior",
+    "editora": "Todavia",
+    "ano": "2019"
+  },
+  {
+    "livro": "O Nariz",
+    "autor": "Luis Fernando Veríssimo",
+    "editora": "Ática",
+    "ano": "2014"
+  },
+  {
+    "livro": "Alice no País das Maravilhas - Classic Edition",
+    "autor": "Lewis Carroll",
+    "editora": "Darkside Books - Fabulas Dark",
+    "ano": "2019"
+  },
+  {
+    "livro": "As Meninas",
+    "autor": "Lygia Fagundes Telles",
+    "editora": "Companhia das Letras",
+    "ano": "2009"
+  },
+  {
+    "livro": "A gente mira no amor e acerta na solidão",
+    "autor": "Ana Suy",
+    "editora": "Paidós",
+    "ano": "2022"
+  },
+  {
+    "livro": "Abigail",
+    "autor": "Catherine Rayner",
+    "editora": "Ciranda Cultural",
+    "ano": "2013"
+  },
+  {
+    "livro": "Memórias de Marta",
+    "autor": "Julia Lopes de Almeida",
+    "editora": "Penquin - Companhia",
+    "ano": "2024"
+  },
+  {
+    "livro": "Quarto de Despejo - Diário de uma favelada",
+    "autor": "Carolina Maria de Jesus",
+    "editora": "Ática",
+    "ano": "2015"
+  },
+  {
+    "livro": "Olhos D'Água",
+    "autor": "Maria da Conceição Evaristo",
+    "editora": "Pallas",
+    "ano": "2014"
+  },
+  {
+    "livro": "O Alienista",
+    "autor": "Machado de Assis",
+    "editora": "Principis",
+    "ano": "2019"
+  },
+  {
+    "livro": "Relatos de um gato viajante",
+    "autor": "Hiro Arikawa",
+    "editora": "Alfaguara",
+    "ano": "2017"
+  },
+  {
+    "livro": "A Pequena Coreografia do Adeus",
+    "autor": "Aline Bei",
+    "editora": "Companhia das Letras",
+    "ano": "2021"
+  },
+  {
+    "livro": "Memórias do Subsolo",
+    "autor": "Fiodor Dostoiévski",
+    "editora": "Penquin - Companhia",
+    "ano": "2021"
+  },
+  {
+    "livro": "Persepólis",
+    "autor": "Marjane Satrapi",
+    "editora": "Quadrinhos na cia",
+    "ano": "2007"
+  },
+  {
+    "livro": "Maus",
+    "autor": "Art Spiegelman",
+    "editora": "Quadrinhos na cia",
+    "ano": "2005"
+  }
+]
